@@ -39,6 +39,7 @@ Aperçu de la maquette Yummy Nouilles !
 
 ## 📁 Structure du projet
 
+```text
 Yummy-nouilles/
 │
 ├── index.html # Page d'accueil
@@ -64,6 +65,7 @@ Yummy-nouilles/
 ├── home.css # Page d'accueil
 ├── menu.css # Page du menu
 └── contact.css # Page de contact
+```
 
 ---
 
